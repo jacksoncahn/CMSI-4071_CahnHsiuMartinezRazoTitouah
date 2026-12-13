@@ -10,7 +10,13 @@ by each team member throughout the development process.
 
 ## 11.1 Jackson Cahn
 
-[Individual contribution]
+### Technical Communication
+
+Something I learned throughout this project was how important it is to communicate with technical specificity about changes being made on your end. Because our project was almost entirely based around the integration of multiple parts of software, it became super critical that we stay aligned to keep the different layers aligned. 
+
+A notable example of this is the database schema being aligned with the typescript types used on the frontend, this required a lot of back and forth between the people working them to make sure everything functioned how we all intended it to. 
+
+Something that helped a lot with our communication was keeping open channels that we updated each other on- slack for longer more detailed updates, confirmation requests, etc., and text for more urgent communication about deadlines or quick check-ins.
 
 ## 11.2 Laith Titouah
 
