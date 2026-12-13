@@ -52,10 +52,15 @@ documentation accurately reflects the implemented system.
 
 [Individual contribution]
 
-## 11.4 Marcus Hsiu
+## 11.4 Marcus Razo
 
-[Individual contribution]
+### DevOps / Version Control 
 
-## 11.5 Eldrick Razo
+My takeaway from this project was the importance of keeping proper version control and well communicating devops practices between members of the development team. With five team members often working in parallel on connecting layers of the app, keeping track of who was working in which branch of each repository became a key factor in not duplicating efforts and avoiding merge conflicts. 
+
+Additionally, keeping each repository organized and intuitive often allowed me to quickly get up to speed on the specifics of each teammates commits without needing to discuss them at length verbally. This ended up being a core component on keeping our output steady across the full stack of the project's architecture, even during weeks where the team had few dedicated meetings.
+
+
+## 11.5 Eldrick Hsiu
 
 [Individual contribution]
