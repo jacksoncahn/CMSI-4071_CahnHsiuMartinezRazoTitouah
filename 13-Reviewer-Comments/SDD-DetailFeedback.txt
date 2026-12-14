@@ -1,0 +1,176 @@
+
+Documentation Feedback ~ Deliverable #5
+Software Design Document ~ Detailed Design
+CMSI 4071 Fall 2026
+==========================================
+
+DETAILED CSC AND CSU DESCRIPTIONS:
+   Strengths
+      Clearly identifies the three major CSCs: MD-Gooey, MD-GooPI,
+         and MD-Queuey.
+      Maintains the architectural decomposition.
+      Correctly identifies React components, hooks, and utility modules
+         as software units rather than traditional classes.
+      Clearly distinguishes frontend and workstation responsibilities.
+      Explicitly identifies the limitations of the current implementation.
+   Suggestions
+      Include a CSC-to-CSU hierarchy table.
+      Identify every CSU and its architectural responsibility.
+      The MD-GooPI CSC has no corresponding detailed software-unit
+         descriptions.
+      Distinguish implemented, planned, and partially implemented CSUs
+         consistently.
+      Include dependency relationships among CSUs.
+      Explain how the three CSCs will operate as one integrated system
+         rather than as separate implementations.
+
+DETAILED CLASS DESCRIPTIONS:
+   Strengths
+      Provides substantial coverage of frontend and workstation software
+         units.
+      Includes fields, types, methods, and responsibilities.
+      Identifies source-file locations.
+      Describes interactions among software units.
+      Maintains a reasonably consistent descriptive format.
+   Suggestions
+      Several descriptions combine multiple classes or modules rather than
+         describing each separately.
+      Include complete method signatures and return types.
+      Define preconditions and postconditions.
+      Specify exceptions and error behavior.
+      Include class invariants.
+      Add detailed descriptions for MD-GooPI software units.
+
+DETAILED INTERFACE DESCRIPTIONS:
+   Strengths
+      Clearly identifies major interfaces.
+      Includes input and output descriptions.
+      Provides useful error-handling information.
+      Distinguishes implemented interfaces from planned ones.
+      Appropriate treatment of React Context and local storage.
+   Suggestions
+      The most important system interfaces remain unspecified.
+      Define complete Neon Data API contracts.
+      Include request and response schemas.
+      Specify authentication and authorization requirements.
+      Define transaction and concurrency behavior.
+      Include error codes and recovery procedures.
+
+DETAILED DATA STRUCTURE DESCRIPTIONS:
+   Strengths
+      Good coverage of frontend and workstation structures.
+      Includes field types and descriptions.
+      Defines queue priorities and job statuses.
+      Supports local persistence and execution tracking.
+   Suggestions
+      No detailed PostgreSQL data structures are provided.
+      Include a consolidated data dictionary.
+      Define required and optional fields consistently.
+      Specify validation constraints.
+      Resolve identifier and status inconsistencies.
+      Include serialized JSON examples.
+
+DETAILED DESIGN DIAGRAMS:
+   Strengths
+      Includes structural and behavioral diagrams.
+      Covers simulation creation and local execution.
+      Includes a job-state machine.
+      Diagrams support the detailed descriptions.
+   Suggestions
+      Diagram coverage is incomplete for the integrated system.
+      Add detailed database-interface diagrams.
+      Add a production GROMACS execution sequence.
+      Include error and recovery paths.
+      Improve consistency of diagram notation.
+
+DATABASE DESIGN AND DESCRIPTION:
+   Strengths
+      Clearly identifies Neon PostgreSQL as the intended database.
+      Explains its role in connecting frontend and workstation.
+      Includes entity relationships and access responsibilities.
+      Discusses authentication and authorization.
+      Recognizes concurrency and consistency requirements.
+   Suggestions
+      This section remains largely architectural.
+      The actual database schema is not fully specified.
+      Include detailed tables, columns, types, and constraints.
+      Define transaction and concurrency mechanisms.
+      Specify database migrations and recovery procedures.
+      Complete the database integration design.
+
+
+----------------------------------------------
+OVERALL ASSESSMENT:
+   Category                          Points
+   CSC/CSU Descriptions:                2 of  2
+   Class Descriptions:                2.5 of  3
+   Interface Descriptions:            2.4 of  3
+   Data structure Descriptions:         1 of  1
+   Design diagrams:                     4 of  4
+   Database design/descriptions:        1 of  2
+                                     ===========
+   Subtotal                          12.9 of 15
+   ------------------------------------------------------
+   Total Percentage:  12.9/15 = 86% which is a B
+
+OVERALL ASSESSMENT
+
+Overall Rating: Good Prototype Detailed Design
+                Incomplete Integrated-System Detailed Design
+
+The detailed SDD is reasonably well organized and provides a substantial
+description of the frontend and workstation software.  It identifies major
+software units, describes their responsibilities, lists fields and methods,
+and includes useful interface specifications, data structures, and behavioral
+diagrams.
+
+The strongest aspects of the document are the detailed frontend component
+descriptions, the workstation priority queue and scheduler, local job-state
+persistence, recovery of interrupted jobs, and the explicit distinction
+between implemented and planned functionality.
+
+The principal document weakness is that the detailed design does not fully
+specify the integrated system described by the architecture.  The frontend
+currently uses browser storage, the workstation uses local JSON files and
+mock execution, and the database integration remains largely conceptual.
+Consequently, the detailed design is relatively strong for the existing
+frontend and local workstation prototype, but incomplete for the intended
+integrated system.
+
+Several sections also describe functions and data structures without
+sufficient information about algorithms, validation, exceptions, state
+transitions, and interface contracts.
+
+
+The document demonstrates solid detailed-design work for the frontend and local workstation components. The class descriptions, priority queue, scheduler, persistent local state, and job-state machine are particularly strong.
+
+However, the detailed design does not yet fully realize the architecture's central objective: integrating simulation creation, persistent database storage, workstation execution, and results retrieval.
+
+Highest-Priority Improvements
+
+Complete detailed MD-GooPI software-unit descriptions.
+
+Define implementation-ready Neon Data API contracts.
+
+Establish consistent simulation identifiers and statuses.
+
+Specify atomic job claiming and concurrency control.
+
+Design the production GROMACS runner and result processor.
+
+Complete the PostgreSQL schema and ER diagram.
+
+Define actual RLS policies and workstation authentication.
+
+Specify recovery from database, workstation, and execution failures.
+
+Add detailed diagrams for the integrated simulation lifecycle.
+
+Reconcile browser storage, local workstation storage, and database persistence responsibilities.
+
+The strongest material demonstrates good software engineering practices. The primary weakness is not the quality of the existing descriptions but the absence of detailed design for several essential integration responsibilities.
+
+The document would be substantially stronger if it described the intended integrated system with the same level of precision currently provided for the frontend and local workstation prototype.
+
+The main revision priority should therefore be completing the missing integration design rather than expanding the already substantial descriptions of existing software units.
+
