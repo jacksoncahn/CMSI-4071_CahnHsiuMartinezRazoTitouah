@@ -32,7 +32,7 @@ Fall 2026
 
 ## Source Code
 
-- [MD-Gooey Source Repository](https://github.com/Molecular-Dynamics-GUI/md-gooey)
+- [MD-Gooey Source Repository](https://github.com/Molecular-Dynamics-GUI/md-gooey) ("dev" branch)
 
 
 
