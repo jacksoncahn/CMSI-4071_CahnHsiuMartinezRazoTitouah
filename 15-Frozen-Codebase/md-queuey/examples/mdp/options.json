@@ -1,0 +1,6 @@
+{
+  "temperatureK": 310,
+  "productionDurationNs": 0.2,
+  "frameIntervalPs": 5,
+  "thermostatTauPs": 0.2
+}

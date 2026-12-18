@@ -1,0 +1,3 @@
+# Add one approved simulation UUID per line (public.simulations.id).
+# Keep real identifiers in a private directory using --allowlist-dir.
+c3c87572-92e6-45ae-8d6b-704000510d73

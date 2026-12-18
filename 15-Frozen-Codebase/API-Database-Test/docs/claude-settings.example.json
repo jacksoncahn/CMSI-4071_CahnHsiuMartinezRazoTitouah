@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run typecheck)",
+      "Bash(npm test)",
+      "Bash(npm run test:e2e)",
+      "Bash(npm run check:frontend:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "mcp__Neon__search_docs",
+      "mcp__Neon__get_doc"
+    ],
+    "deny": [
+      "mcp__Neon__delete_project",
+      "mcp__Neon__delete_branch",
+      "mcp__Neon__reset_from_parent",
+      "mcp__Neon__set_default_branch",
+      "mcp__Neon__restore_snapshot",
+      "mcp__Neon__finalize_branch_restore",
+      "mcp__Neon__delete_postgres_database",
+      "mcp__Neon__delete_postgres_role",
+      "mcp__Neon__delete_postgres_endpoint",
+      "mcp__Neon__delete_data_api",
+      "mcp__Neon__disable_auth"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "md-gooey-api-database-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Database proof of concept for MD Gooey using the Neon Data API",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:migrations": "node tests/db/migrations.check.mjs",
+    "test:e2e": "node tests/e2e/data-api.e2e.ts",
+    "test:e2e:runs": "node tests/e2e/runs.e2e.ts",
+    "test:cold-start": "node tests/e2e/cold-start.e2e.ts",
+    "sync:frontend": "node scripts/frontend-copies.mts sync",
+    "check:frontend": "node scripts/frontend-copies.mts check"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "forceField": "amber99sb-ildn",
+  "waterModel": "tip3p",
+  "equilibrationOptions": "both",
+  "temperatureK": 300,
+  "pressureBar": 1,
+  "nvtLengthPs": 100,
+  "nptLengthPs": 100,
+  "productionLengthNs": 1,
+  "frameIntervalPs": 10,
+  "timeStepFs": 2,
+  "bondConstraints": "h-bonds",
+  "minimizationAlgorithm": "steep",
+  "minimizationForceTolerance": 1000,
+  "minimizationMaxSteps": 50000,
+  "thermostat": "V-rescale",
+  "thermostatTauPs": 0.1,
+  "barostat": "C-rescale",
+  "barostatTauPs": 2,
+  "compressibility": 0.000045,
+  "restrainProtein": true,
+  "energyIntervalPs": 10,
+  "cutoffNm": null,
+  "verificationParams": {
+    "temperature": true,
+    "pressure": true,
+    "system_volume": false,
+    "density": true
+  }
+}

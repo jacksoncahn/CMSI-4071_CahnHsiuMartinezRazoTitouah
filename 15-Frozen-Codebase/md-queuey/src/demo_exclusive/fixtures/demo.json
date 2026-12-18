@@ -1,0 +1,225 @@
+{
+  "format": "md-queuey.mock-jobs.v1",
+  "jobs": [
+    {
+      "simulation": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "simName": "Low priority",
+        "created_at": "2026-01-01T12:00:00Z",
+        "updated_at": "2026-01-01T12:00:00Z",
+        "status": "unknown",
+        "currentVersion": 1,
+        "isComplete": true,
+        "simulation_params": {
+          "gromacsVersion": "gmx",
+          "proteinId": "1AKI",
+          "proteinMetadata": null,
+          "cleanProtein": true,
+          "forceField": "amber99sb-ildn",
+          "waterModel": "tip3p",
+          "boxType": "cubic",
+          "boxDistance": 1,
+          "positiveIon": "NA",
+          "negativeIon": "CL",
+          "solventGroup": "SOL",
+          "ionConcentration": 0.15,
+          "neutralizeSystem": true,
+          "useGpu": false,
+          "equilibrationOptions": "both",
+          "verificationParams": {
+            "temperature": true,
+            "pressure": true,
+            "system_volume": true
+          },
+          "enableMaxIonsWarning": false,
+          "maxIonWarnings": null,
+          "enableMaxMinimizationWarning": false,
+          "maxMinimizationWarnings": null,
+          "enableMaxEquilibrationWarning": false,
+          "maxEquilibrationWarnings": null,
+          "enableRunSimulationWarning": false,
+          "maxRunSimulationWarnings": null
+        }
+      },
+      "submitted_at": "2026-01-01T12:00:00Z",
+      "priority": 1,
+      "mock_failure": false
+    },
+    {
+      "simulation": {
+        "id": "00000000-0000-4000-8000-000000000002",
+        "simName": "Normal first",
+        "created_at": "2026-01-01T12:00:00Z",
+        "updated_at": "2026-01-01T12:00:00Z",
+        "status": "unknown",
+        "currentVersion": 1,
+        "isComplete": true,
+        "simulation_params": {
+          "gromacsVersion": "gmx",
+          "proteinId": "1AKI",
+          "proteinMetadata": null,
+          "cleanProtein": true,
+          "forceField": "amber99sb-ildn",
+          "waterModel": "tip3p",
+          "boxType": "cubic",
+          "boxDistance": 1,
+          "positiveIon": "NA",
+          "negativeIon": "CL",
+          "solventGroup": "SOL",
+          "ionConcentration": 0.15,
+          "neutralizeSystem": true,
+          "useGpu": false,
+          "equilibrationOptions": "both",
+          "verificationParams": {
+            "temperature": true,
+            "pressure": true,
+            "system_volume": true
+          },
+          "enableMaxIonsWarning": false,
+          "maxIonWarnings": null,
+          "enableMaxMinimizationWarning": false,
+          "maxMinimizationWarnings": null,
+          "enableMaxEquilibrationWarning": false,
+          "maxEquilibrationWarnings": null,
+          "enableRunSimulationWarning": false,
+          "maxRunSimulationWarnings": null
+        }
+      },
+      "submitted_at": "2026-01-01T12:01:00Z",
+      "priority": 2,
+      "mock_failure": false
+    },
+    {
+      "simulation": {
+        "id": "00000000-0000-4000-8000-000000000004",
+        "simName": "High second",
+        "created_at": "2026-01-01T12:00:00Z",
+        "updated_at": "2026-01-01T12:00:00Z",
+        "status": "unknown",
+        "currentVersion": 1,
+        "isComplete": true,
+        "simulation_params": {
+          "gromacsVersion": "gmx",
+          "proteinId": "1AKI",
+          "proteinMetadata": null,
+          "cleanProtein": true,
+          "forceField": "amber99sb-ildn",
+          "waterModel": "tip3p",
+          "boxType": "cubic",
+          "boxDistance": 1,
+          "positiveIon": "NA",
+          "negativeIon": "CL",
+          "solventGroup": "SOL",
+          "ionConcentration": 0.15,
+          "neutralizeSystem": true,
+          "useGpu": false,
+          "equilibrationOptions": "both",
+          "verificationParams": {
+            "temperature": true,
+            "pressure": true,
+            "system_volume": true
+          },
+          "enableMaxIonsWarning": false,
+          "maxIonWarnings": null,
+          "enableMaxMinimizationWarning": false,
+          "maxMinimizationWarnings": null,
+          "enableMaxEquilibrationWarning": false,
+          "maxEquilibrationWarnings": null,
+          "enableRunSimulationWarning": false,
+          "maxRunSimulationWarnings": null
+        }
+      },
+      "submitted_at": "2026-01-01T12:03:00Z",
+      "priority": 3,
+      "mock_failure": false
+    },
+    {
+      "simulation": {
+        "id": "00000000-0000-4000-8000-000000000003",
+        "simName": "High first",
+        "created_at": "2026-01-01T12:00:00Z",
+        "updated_at": "2026-01-01T12:00:00Z",
+        "status": "unknown",
+        "currentVersion": 1,
+        "isComplete": true,
+        "simulation_params": {
+          "gromacsVersion": "gmx",
+          "proteinId": "1AKI",
+          "proteinMetadata": null,
+          "cleanProtein": true,
+          "forceField": "amber99sb-ildn",
+          "waterModel": "tip3p",
+          "boxType": "cubic",
+          "boxDistance": 1,
+          "positiveIon": "NA",
+          "negativeIon": "CL",
+          "solventGroup": "SOL",
+          "ionConcentration": 0.15,
+          "neutralizeSystem": true,
+          "useGpu": false,
+          "equilibrationOptions": "both",
+          "verificationParams": {
+            "temperature": true,
+            "pressure": true,
+            "system_volume": true
+          },
+          "enableMaxIonsWarning": false,
+          "maxIonWarnings": null,
+          "enableMaxMinimizationWarning": false,
+          "maxMinimizationWarnings": null,
+          "enableMaxEquilibrationWarning": false,
+          "maxEquilibrationWarnings": null,
+          "enableRunSimulationWarning": false,
+          "maxRunSimulationWarnings": null
+        }
+      },
+      "submitted_at": "2026-01-01T12:02:00Z",
+      "priority": 3,
+      "mock_failure": false
+    },
+    {
+      "simulation": {
+        "id": "00000000-0000-4000-8000-000000000005",
+        "simName": "Normal deliberate failure",
+        "created_at": "2026-01-01T12:00:00Z",
+        "updated_at": "2026-01-01T12:00:00Z",
+        "status": "unknown",
+        "currentVersion": 1,
+        "isComplete": true,
+        "simulation_params": {
+          "gromacsVersion": "gmx",
+          "proteinId": "1AKI",
+          "proteinMetadata": null,
+          "cleanProtein": true,
+          "forceField": "amber99sb-ildn",
+          "waterModel": "tip3p",
+          "boxType": "cubic",
+          "boxDistance": 1,
+          "positiveIon": "NA",
+          "negativeIon": "CL",
+          "solventGroup": "SOL",
+          "ionConcentration": 0.15,
+          "neutralizeSystem": true,
+          "useGpu": false,
+          "equilibrationOptions": "both",
+          "verificationParams": {
+            "temperature": true,
+            "pressure": true,
+            "system_volume": true
+          },
+          "enableMaxIonsWarning": false,
+          "maxIonWarnings": null,
+          "enableMaxMinimizationWarning": false,
+          "maxMinimizationWarnings": null,
+          "enableMaxEquilibrationWarning": false,
+          "maxEquilibrationWarnings": null,
+          "enableRunSimulationWarning": false,
+          "maxRunSimulationWarnings": null
+        }
+      },
+      "submitted_at": "2026-01-01T12:04:00Z",
+      "priority": 2,
+      "mock_failure": true
+    }
+  ]
+}

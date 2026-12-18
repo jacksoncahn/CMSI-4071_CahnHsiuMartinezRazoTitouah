@@ -50,7 +50,13 @@ documentation accurately reflects the implemented system.
 
 ## 11.3 Jake Martinez
 
-[Individual contribution]
+### Scrum Management and Organizing Agile Timelines 
+
+I organized many of the agile timelines for this project and I completely understimated how much time and energy would be required to organize team meetings and standups. It was hard to organize meetings and code jamming sessions with all of our different schedules, different pacing, and different story point assesments of our assignments. Even the slightest bit of deviancy in the organizational timeline led to snowballing delays in project developemnt. 
+
+This put us behind in a lot of our sprints and I realized how jeprodizing that was because we were actively working with a customer. It's dissapointing to have to tell a customer we cannot meet their needs in a strong timeline. Our lack of meeting also gave the customer less opportunties to voice their feedback in the development process. 
+
+Going forward, I would like to establish much stronger scheduling for standups, and factor communication into the caluclation of sprints. Hopefully this will vastly produce productivity and our ability to communicate both progress and delays to the customer. 
 
 ## 11.4 Marcus Razo
 
